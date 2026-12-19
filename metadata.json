@@ -1,0 +1,6 @@
+{
+  "name": "BFF Artificial Life Monitor",
+  "description": "Real-time dashboard for monitoring self-replicating BFF artificial-life simulations with live canvas visualization and Chart.js telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
